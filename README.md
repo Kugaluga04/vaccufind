@@ -135,9 +135,21 @@ For each patient, from the top of the waiting list, the system looks at every va
   | ![Home](docs/screenshots/home.png) | ![Registration](docs/screenshots/registration.png) |
 -->
 
- | Home page | Patient registration |
+ | Home Page | Patient Registration |
  |:---:|:---:|
  | ![Home](screenshots/vaccufind_img_1.jpg) | ![Registration](screenshots/vaccufind_img_2.jpg) |
+ 
+ | Admin Login | Admin Console: Waiting List |
+ |:---:|:---:|
+ | ![Admin Login](screenshots/vaccufind_img_3.jpg) | ![Admin Console: Waiting List](screenshots/vaccufind_img_4.jpg) |
+ 
+ | Add Vaccine Form | Patient Search and Details Pop-up |
+ |:---:|:---:|
+ | ![Add Vaccine Form](screenshots/vaccufind_img_5.jpg) | ![Patient Search and Details Pop-up](screenshots/vaccufind_img_6.jpg) |
+ 
+ | Settings Panel | Super Admin Console |
+ |:---:|:---:|
+ | ![Settings](screenshots/vaccufind_img_7.jpg) | ![Super Admin Console](screenshots/vaccufind_img_8.jpg) |
 
 ---
 
