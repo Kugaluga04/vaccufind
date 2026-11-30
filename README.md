@@ -416,7 +416,7 @@ Fork the repo, make a branch, and open a pull request. Please follow these rules
 
 Built in 2021 by **Team CyberTraq** for COMP 2225 Software Engineering, University of the West Indies, Cave Hill.
 
-* Maintained and upgraded by **Romaine** ([@YOUR-GITHUB-USERNAME](https://github.com/YOUR-USERNAME)): admin console, logins, patient search, the Schedule Patients pop-up, worker lists, paging, demo data and the 2026 upgrades.
+* Maintained and upgraded by **Romaine** ([@Kugaluga04](https://github.com/Kugaluga04)): admin console, logins, patient search, the Schedule Patients pop-up, worker lists, paging, demo data and the 2026 upgrades.
 * Original teammates: *add names here, with their permission.*
 
 Layout built with [Mobirise](https://mobirise.com) and [Bootstrap 4](https://getbootstrap.com).
