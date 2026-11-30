@@ -123,7 +123,7 @@ For each patient, from the top of the waiting list, the system looks at every va
 
 ---
 
-## 🖼️ Screenshots
+## 📸 Screenshots
 
 <!--
   ADD YOUR SCREENSHOTS HERE
