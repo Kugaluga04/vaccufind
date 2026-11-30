@@ -404,7 +404,6 @@ Fork the repo, make a branch, and open a pull request. Please follow these rules
 10. **Never commit passwords.** Keep them in `config.php`.
 
 ### Ideas for the next version
-- [ ] Hash passwords with `password_hash()`
 - [ ] CSRF tokens on every form
 - [ ] Email or SMS reminders for appointments
 - [ ] Export the waiting list and appointments to CSV
