@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img width="96" height="70" alt="product-logo-black-96x70" src="https://github.com/user-attachments/assets/eb6da982-5e18-4f09-9c10-cebd2b5bc6e4" /> VaccuFind
+# 💉 VaccuFind
 
 ### A vaccination scheduling system for Barbados, built as a university group project
 
