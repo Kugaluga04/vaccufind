@@ -137,7 +137,7 @@ For each patient, from the top of the waiting list, the system looks at every va
 
  | Home page | Patient registration |
  |:---:|:---:|
- | ![Home](screenshots/vaccufind_img_1.jpg) | ![Registration](screenshots/vaccufind_img_2.jpgg) |
+ | ![Home](screenshots/vaccufind_img_1.jpg) | ![Registration](screenshots/vaccufind_img_2.jpg) |
 
 ---
 
