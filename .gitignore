@@ -1,0 +1,19 @@
+# Private settings (database login). Copy config.example.php to config.php. NEVER commit config.php.
+config.php
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backups, logs and archives
+*.bak
+*.log
+*.zip
+*.tmp
+
+# Anything you keep for yourself
+private/
+docs/private/
